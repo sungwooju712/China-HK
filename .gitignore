@@ -17,6 +17,8 @@ dist/
 reports/
 tmp/
 _data.json
+watchlist.json
+.cache/
 *.log
 
 # OS / 편집기

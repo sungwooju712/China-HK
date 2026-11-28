@@ -1,0 +1,35 @@
+{
+  "filters": {
+    "min_market_cap_krw": 500000000000,
+    "min_dividend_yield_pct": 3.0,
+    "max_debt_ratio_pct": 100.0,
+    "apply_debt_ratio_to_financials": false,
+    "min_revenue_krw": 200000000000,
+    "revenue_unknown": "keep",
+    "industry_unknown": "nonfinancial",
+    "debt_unknown": "drop"
+  },
+  "dividend_window_days": 365,
+  "markets": {
+    "a_share": true,
+    "hong_kong": true
+  },
+  "output": {
+    "dir": "reports",
+    "open_browser": true,
+    "open_folder": false,
+    "date_folder": true,
+    "ui_idle_seconds": 120,
+    "label": ""
+  },
+  "network": {
+    "timeout": 45,
+    "retries": 3,
+    "workers": 6,
+    "cache_hours": 0
+  },
+  "pdf": {
+    "font_path": "",
+    "bold_font_path": ""
+  }
+}
